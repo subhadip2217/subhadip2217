@@ -36,29 +36,16 @@ I'm a student and self-driven developer from India who enjoys exploring technolo
   <tr>
     <td width="50%" valign="top">
       <h3>🎧 <a href="https://github.com/subhadip2217/SubhuMusic">SubhuMusic</a></h3>
-      <p>An Android music player bringing music discovery, a personal library, lyrics, playlists and a rich playback experience together.</p>
+      <p>An Android music player with music discovery, a personal library, lyrics, playlists and a dedicated playback experience — alongside its web music player.</p>
+      <a href="https://subhumusic-web.vercel.app/"><img src="https://img.shields.io/badge/Live-Web%20Player-7c3aed?style=flat&logo=vercel&logoColor=white" alt="Open SubhuMusic web player" /></a>
       <a href="https://github.com/subhadip2217/SubhuMusic/releases/latest"><img src="https://img.shields.io/github/v/release/subhadip2217/SubhuMusic?style=flat&logo=android&label=Latest%20release" alt="Latest SubhuMusic release" /></a>
-      <br/><sub>Kotlin · Java · Android</sub>
+      <br/><sub>Kotlin · Java · Android · React · Vite</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>▶️ <a href="https://github.com/subhadip2217/SubhuTube">SubhuPlay</a></h3>
-      <p>An Android video-discovery and study companion, designed around public-video discovery and a focused space for learning notes.</p>
-      <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android&logoColor=white" alt="Android project" />
-      <br/><sub>Kotlin · Jetpack Compose · Android</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🔥 <a href="https://github.com/subhadip2217/embercast">EMBERCAST</a></h3>
-      <p>A real-time 3D software renderer written in pure C. It renders a first-person labyrinth using CPU raycasting and also targets WebAssembly.</p>
-      <img src="https://img.shields.io/badge/Language-C-A8B9CC?style=flat&logo=c&logoColor=black" alt="C language" />
-      <br/><sub>C · Software rendering · WebAssembly</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ <a href="https://github.com/subhadip2217/helix-synth">Aura OS</a></h3>
-      <p>A cinematic virtual computer that runs in the browser, with draggable windows, a taskbar, a terminal and built-in mini apps.</p>
-      <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat&logo=react&logoColor=black" alt="React 19" />
-      <br/><sub>React · Vite · Tailwind · Framer Motion</sub>
+      <h3>💜 <a href="https://github.com/subhadip2217/aigf">AIGF</a></h3>
+      <p>A web-based AI companion named Aria, featuring conversational AI, persistent memory with Google sign-in, image generation and voice playback.</p>
+      <img src="https://img.shields.io/badge/AI-Companion-8b5cf6?style=flat&logo=openai&logoColor=white" alt="AI companion project" />
+      <br/><sub>Next.js · Groq · Supabase · AI Horde</sub>
     </td>
   </tr>
 </table>
